@@ -3,8 +3,6 @@
 ## In lemmy-directory
 * Modify scripts/directory_to_json.py
   - Add an output for the new file with the section names
-* Modify the github action update-comms.yml
-  - Add cp ./_newcat_comms.json ../bestofbot
 
 ## In Lemmy
 * Create a new bot account
