@@ -32,3 +32,6 @@ Welcome to the bestofbot wiki!
 ## In Google Cloud
 * Go to Cloud Run Jobs
 * Add a trigger to run the job
+
+## In Lemmy
+* Set the bot as mod after it has posted once
