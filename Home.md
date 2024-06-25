@@ -10,7 +10,10 @@ Welcome to the bestofbot wiki!
 
 ## In Lemmy
 * Create a new bot account
-* Ensure it is marked as a bot
+  - Ensure it is marked as a bot
+* Verify email
+  - Yawn while waiting for application to be accepted 🥱
+  - (you can continue at this point, as long as it is accepted before the bot runs!)
 
 ## In Google Cloud
 * Add a secret for the bot account
