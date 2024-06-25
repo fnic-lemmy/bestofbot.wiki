@@ -27,6 +27,7 @@ Welcome to the bestofbot wiki!
 ## In bestofbot
 * Switch to the community-update branch
 * Add a new line to deploy.sh, replacing the job name, title, bot account, and secret names
+* Merge the PR "[automated] Community updates"
 
 ## In Google Cloud
 * Go to Cloud Run Jobs
