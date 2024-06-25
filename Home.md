@@ -17,7 +17,12 @@ Welcome to the bestofbot wiki!
 
 ## In Google Cloud
 * Add a secret for the bot account
-* Switch to Permissions and add the compute service account (search for "compute") as "Secret Accessor"
+* Switch to Permission and add the compute service account (search for "compute") as "Secret Accessor"
+  - Click View by Roles
+  - Click Grant Access
+  - Type "compute" and select the service account
+  - Click Role and type "acce" - select the Secret Accessor role
+  - Click Save
 
 ## In bestofbot
 * Switch to the community-update branch
