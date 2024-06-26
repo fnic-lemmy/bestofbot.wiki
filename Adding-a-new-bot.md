@@ -29,5 +29,8 @@
 * Go to Cloud Run Jobs
 * Add a trigger to run the job
 
+## In TheGood.Cloud
+* Add entry for the bot to the bestofbots calendar (@chris-y will need to do this)
+
 ## In Lemmy
-* Set the bot as mod after it has posted once
+* Set the bot as mod after it has posted once (this allows the bot to lock the post - may change this to use a different account to avoid lots of bots being mods)
