@@ -20,6 +20,8 @@
   - Click Role and type "acce" - select the Secret Accessor role
   - Click Save
 
+(google cloud > console > security > secret manager)
+
 ## In bestofbot
 * Switch to the community-update branch
 * Add a new line to deploy.sh, replacing the job name, title, bot account, and secret names
